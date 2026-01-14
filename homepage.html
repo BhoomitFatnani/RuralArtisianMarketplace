@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="homepage.css">
+    <script src="homepage.js"></script>
+</head>
+<body>
+    <!-- Navbar Starts -->
+    <nav class="d-flex align-items-center w-100">
+        <h1>
+            <i>icon</i>
+            <span>Name</span>
+        </h1>
+        <div class=" d-flex align-items-center SearchBar justify-content-center">
+            <input type="text" placeholder="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+ 
+    <div>
+        <ul class="d-flex">
+            <li><a href="" class="text-black">Home</a></li>
+            <li><a href=""><i class="fa-solid fa-cart-arrow-down text-black"></i></a></li>
+            <li><a href="" class="text-black">About US</a></li>
+            <li><a href=""><i class="fa-solid fa-user text-black"></i></a></li>
+
+        </ul>
+    </div>
+    </nav>
+    <!-- Navbar Ends -->
+     <!-- Hero Starts -->
+    <div class="hero">
+    <h1>Welcome to my website</h1>
+</div>
+    <!-- Hero Ends -->
+  
+
+    <!-- Review -->
+    <section id="reviews">
+    <h2 class="section-title">What People Say</h2>
+
+    <div class="review-form">
+        <h3>Add Your Review</h3>
+        <div class="input-group">
+            <input type="text" id="reviewerName" placeholder="Name" required>
+            <select id="reviewerRating">
+                <option value="5">⭐⭐⭐⭐⭐</option>
+                <option value="4">⭐⭐⭐⭐</option>
+                <option value="3">⭐⭐⭐</option>
+                <option value="2">⭐⭐</option>
+                <option value="1">⭐</option>
+            </select>
+        </div>
+        <textarea id="reviewerText" placeholder="Write your thoughts..." rows="3" required></textarea>
+        <button onclick="addReview()">Post Review</button>
+    </div>
+
+    <div class="slider-container">
+        <button class="nav-btn prev-btn" onclick="moveSlide(-1)">&#10094;</button>
+        
+        <div class="slider-window">
+            <div class="slider-track" id="reviewsTrack">
+                </div>
+        </div>
+
+        <button class="nav-btn next-btn" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+    
+    <div class="slider-dots" id="sliderDots"></div>
+</section>
+</body>
+</html>
